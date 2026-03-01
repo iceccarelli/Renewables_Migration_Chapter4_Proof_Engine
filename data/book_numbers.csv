@@ -1,0 +1,24 @@
+Metric,Value,Unit,Source,Description
+Capacity Unlock,30,%,Chapter 4,MCP+DLR capacity gain
+New Cable Cost,5,Billion EUR,Chapter 4,Cost of new physical cables
+Redispatch Cost 2025,3.2,Billion EUR,Table 2.2,Crisis peak redispatch cost
+Redispatch Cost 2030,0.8,Billion EUR,Table 2.2,Protocol era redispatch cost
+SuedLink Cost,10.5,Billion EUR,Table A.3,Physical buildout cost
+SuedOstLink Cost,5.2,Billion EUR,Table A.3,Physical buildout cost
+A-Nord Cost,4.8,Billion EUR,Table A.3,Physical buildout cost
+Ultranet Cost,3.1,Billion EUR,Table A.3,Physical buildout cost
+BalWin Cost,22.3,Billion EUR,Table A.3,Offshore physical cost
+Total HVDC Cost,45.9,Billion EUR,Table A.3,Grand total physical buildout
+Copper Demand,550,kt,Table A.4,Annual demand for grid expansion
+Copper Import Dep,98,%,Table A.4,Import dependency for copper
+Copper Protocol Offset,35,%,Table A.4,Virtual capacity reduction in copper demand
+Aluminum Protocol Offset,25,%,Table A.4,Efficiency reduction in aluminum demand
+Steel Protocol Offset,20,%,Table A.4,Optimization reduction in steel demand
+Offshore Cost c0,100,M EUR,Equation 4.5,Base offshore connection cost
+Offshore Cost cL,2,M EUR/km,Equation 4.5,Distance-dependent cost coefficient
+Offshore Cost cD,0.5,M EUR/m^2,Equation 4.5,Depth-dependent cost coefficient (quadratic)
+Offshore Cost cint,0.1,M EUR/km-ln(m),Equation 4.5,Interaction coefficient
+Protocol Cost Offset,40,%,Figure 4.2,Max cost reduction from MCP optimization
+Virtual Line Cost Factor,10,%,Section 4.3.1,VTL cost relative to physical line
+Industrial Jobs Clawback,64000,Jobs,Table A.5,Jobs retained via MCP optimization
+Sovereign Command Index 2030,0.95,Index,Table A.6,Protocol era command index
