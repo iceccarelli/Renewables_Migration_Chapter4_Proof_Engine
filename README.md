@@ -38,10 +38,10 @@ graph TD
     C --> D[Ch 4: Copper Goldmine<br/>Static Copper → Sovereign Digital Arteries]
     
     D --> E[Core Verification Layer<br/>chapter4_core.py]
-    E --> F[Copper Capacity Unlock Simulator (30-40%)]
-    F --> G[Dynamic Line Rating & Agentic Flow Prover]
-    G --> H[Extension Cord Cost Optimizer (Eq. 4.5)]
-    H --> I[Virtual Transmission Lines (VTL) & AGP Framework]
+    E --> F[Copper Capacity Unlock 30-40]
+    F --> G[Dynamic Line Rating & Agentic Flow]
+    G --> H[Extension Cord Cost Optimizer Eq 4.5]
+    H --> I[Virtual Transmission Lines VTL & AGP]
     I --> J[2030 Sovereign Nervous System Horizon]
     
     subgraph Production Integrator Tools
