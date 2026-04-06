@@ -5,9 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 
-This repository is the **official computational companion** to Chapter 4 of Vincenzo Grimaldi’s *The Renewables Migration* (March 21, 2026). It mathematically verifies the pivotal infrastructure transformation at 03:35 — the exact moment the €1.45 trillion Energiewende receipt is reconciled at the transmission level. The proof engine turns €320 billion in copper, the north-south bottleneck, thermal limits, and imported extension cords into sovereign digital arteries through MCP-enabled Dynamic Line Rating (30–40 % capacity unlock), agentic flow optimisation, and virtual transmission lines.
-
-The 03:17 narrative thread continues here. Every preceding chapter’s foundation — the €700 billion U-Turn and the €580 billion crowdfunded empire — now converges on Germany’s physical grid skeleton. The protocol turns static copper into intelligent, sovereign arteries. This production-ready codebase delivers verifiable 30–40 % capacity unlock simulations, Extension Cord Cost Equation (4.5), HVDC Pipeline trade-offs, Virtual Transmission Lines (VTL), and the 2030 Sovereign Nervous System verdict for developers and system integrators to embed MCP intelligence into live transmission architectures.
+This repository is the **official computational companion** to Chapter 4 of Vincenzo Grimaldi’s *The Renewables Migration* (March 21, 2026).
 
 ---
 
@@ -127,14 +125,6 @@ Renewables_Migration_Chapter4_Proof_Engine/
 | **Virtual Transmission Lines (VTL) & AGP** | 4.3       | Full Agentic Grid Protocol and virtual conductor modelling |
 | **Sovereign Arteries Horizon**   | 4.5             | 2030 verdict — from arteries to nervous system |
 | **Book Data Export**             | 4.5             | One-click CSV matching Appendix A |
-
----
-
-## Technical Integration Philosophy
-
-The codebase mirrors the same engineering standards the book demands of the grid: **modular, sovereign, and verifiable**. All simulations use the precise extended swing equation from Appendix A.9, with ΦMCP damping and the full AGP framework at the transmission level. No external API calls — full data sovereignty by design. Ready for live MCP connectors (Anthropic/Linux Foundation standard) to replace synthetic data with real grid telemetry.
-
-This is the **executable nervous system** that proves the book’s blueprint has already liberated Germany’s copper arteries.
 
 ---
 
